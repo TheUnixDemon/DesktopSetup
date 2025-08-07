@@ -1,4 +1,5 @@
 nvidia 
 nvidia-utils
+nvidia-settings
 # 32 bit
 lib32-nvidia-utils
